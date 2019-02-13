@@ -13,6 +13,7 @@ cmake ../
 make
 
 Result is 
+
 '''
 Scanning dependencies of target realsense
 [  1%] Building CXX object CMakeFiles/realsense.dir/src/archive.cpp.o
@@ -22,8 +23,10 @@ In file included from /home/mike/intel/github/librealsense/src/archive.h:8:
         std::function<void()> continuation;
 '''
 
-So added 
+So added
+ 
 '''
 #include <functional>
 '''
+
 To '''archive.cpp''' and many other source files.
