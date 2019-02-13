@@ -5,12 +5,13 @@ As this is a "legacy" device, we need to go back to the tag v1.12.1
 Unfortunately g++ has moved on, so the code won't compile without a few fixes.
 
 Here's what I did.
-
+```
 git checkout tags/v1.12.1 -b R200
 mkdir build
 cd build
 cmake ../
 make
+```
 
 Result is 
 
