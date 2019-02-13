@@ -9,7 +9,7 @@ Here's what I did.
 git checkout tags/v1.12.1 -b R200
 mkdir build
 cd build
-cmake ../
+cmake ../ -DBUILD_EXAMPLES=true -DCMAKE_BUILD_TYPE=Release
 make
 ```
 
@@ -24,10 +24,4 @@ In file included from /home/mike/intel/github/librealsense/src/archive.h:8:
         std::function<void()> continuation;
 ```
 
-So added
- 
-```
-#include <functional>
-```
-
-To ```archive.cpp``` and many other source files.
+So added ```#include <functional>``` to ```archive.cpp``` and many other source files.
