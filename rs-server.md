@@ -1,5 +1,13 @@
 # rs-server for R200
 
+## Aim
+
+Create a networked depth camera with R200 and GigaByte (Intel) 12V computer.
+
+Based on this project.
+<https://dev.intelrealsense.com/docs/open-source-ethernet-networking-for-intel-realsense-depth-cameras>
+  
+
 Running ```rs-server``` built from latest source gives 
 
 ```sh
